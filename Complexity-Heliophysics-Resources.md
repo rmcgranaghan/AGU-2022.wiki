@@ -19,5 +19,7 @@ Welcome to the resource exchange wiki for Complexity Heliophysics (and Earth and
 
 *Communities*
 - Complexity and Systems Heliophysics Community of Practice [(see this visionary poster)](https://helio2050.ipostersessions.com/default.aspx?s=18-47-C7-68-3C-65-78-21-02-6E-42-A7-0B-D0-50-EA)
+- [Santa Fe Institute](santafe.edu/)
+
 
 
