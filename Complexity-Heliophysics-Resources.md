@@ -14,7 +14,10 @@ Welcome to the resource exchange wiki for Complexity Heliophysics (and Earth and
 - The evolution of heliophysics: Complexity, community, and open science [McGranaghan, 2022](https://www.frontiersin.org/articles/10.3389/fspas.2022.951411/full)
 - How open data and interdisciplinary collaboration improve our understanding of space weather: A risk and resiliency perspective [Ledvina and McGranaghan, et al., 2022](https://www.frontiersin.org/articles/10.3389/fspas.2022.1067571/full)
 - Catastrophic shifts in ecosystems [Scheffer, M., et al., 2001](https://www.nature.com/articles/35098000)
+
+*Books*
 - Worlds Hidden in Plain Sight [Krakauer, et al., 2018](https://www.sfipress.org/books/worlds-hidden-in-plain-sight)
+- The Structure of Scientific Revolutions [Kuhn, 1962](https://www.goodreads.com/book/show/61539.The_Structure_of_Scientific_Revolutions)
 
 
 *Communities*
